@@ -1,7 +1,7 @@
 %undefine _debugsource_packages
 
 Name:		nqp
-Version:	2026.07
+Version:	2026.11
 Release:	1
 Summary:	Not Quite Perl (6)
 
@@ -13,7 +13,7 @@ Source0:	https://github.com/Raku/nqp/releases/download/%{version}/nqp-%{version}
 BuildRequires:	make
 BuildRequires:	readline-devel gmp-devel icu-devel
 BuildRequires:	perl(Test::Harness)
-BuildRequires:	pkgconfig(moar)
+BuildRequires:	pkgconfig(moar) >= 2026.11
 BuildRequires:	perl-devel
 
 %description
