@@ -1,19 +1,19 @@
 %undefine _debugsource_packages
 
 Name:		nqp
-Version:	2026.11
+Version:	2026.12
 Release:	1
 Summary:	Not Quite Perl (6)
 
 Group:		Development/Perl
 License:	Artistic 2.0 and ISC and WTFPL
 URL:		https://github.com/perl6/nqp
-Source0:	https://github.com/Raku/nqp/releases/download/%{version}/nqp-%{version}.tar.gz
+Source0:	https://rakudo.org/dl/nqp/nqp-%{version}.tar.gz
 
 BuildRequires:	make
 BuildRequires:	readline-devel gmp-devel icu-devel
 BuildRequires:	perl(Test::Harness)
-BuildRequires:	pkgconfig(moar) >= 2026.11
+BuildRequires:	pkgconfig(moar) >= 2026.12
 BuildRequires:	perl-devel
 
 %description
